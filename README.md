@@ -36,6 +36,7 @@ Attempt to use RDRII deadeye mechanism into RE4r using aimbot combined with slow
 * **High Gameplay Disruption**: Forced crits, stacked multipliers, bullet steering, and finishers heavily alter combat pacing and resource tension, making it best suited for sandbox testing or specific weak-point/boss experiments.
 
 ---
+<img width="1920" height="1200" alt="20D1A8~1" src="https://github.com/user-attachments/assets/fb84cc9d-1dbd-4924-a7a5-8e3f37f78f23" />
 
 ## 中文
 
